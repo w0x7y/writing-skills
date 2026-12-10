@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/icon.png" width="192" alt="Rime blue agent face above two lines of text">
+</p>
+
 # Writing skills
 
 Three skills that help coding agents write clear prose, documentation, and project READMEs. They work together and follow your project's writing style.
