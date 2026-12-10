@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon.png" width="192" alt="Rime blue agent face above two lines of text">
+  <img src="assets/icon.svg" width="256" alt="Rime blue agent face above two lines of text">
 </p>
 
 # Writing skills

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" color="#7AA4E4" role="img" aria-labelledby="title">
+  <title id="title">Rime blue writing agent</title>
+  <rect x="130" y="206" width="500" height="268" rx="104" fill="none" stroke="currentColor" stroke-width="45"/>
+  <g fill="currentColor">
+    <rect x="357" y="58" width="46" height="112" rx="23"/>
+    <circle cx="282" cy="340" r="48"/>
+    <circle cx="478" cy="340" r="48"/>
+    <rect x="44" y="590" width="672" height="30" rx="15"/>
+    <rect x="44" y="660" width="430" height="30" rx="15"/>
+    <rect x="488" y="645" width="20" height="59" rx="3"/>
+  </g>
+</svg>
