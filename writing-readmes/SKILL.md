@@ -5,24 +5,28 @@ description: Write, restructure, or review a repository README or README.md, inc
 
 # Writing READMEs
 
+Follow all rules in this skill unless the user gives different instructions.
+
 Follow [writing-for-humans](../writing-for-humans/SKILL.md) for prose. When writing separate guides or reference pages, use [writing-docs](../writing-docs/SKILL.md).
 
 ## Start with the project
 
-- Use the project name as the top-level heading. Explain what the project does in one or two sentences.
+- Use the project name as the top-level heading. Explain what it does and what makes it worth choosing. Name what it replaces or the specific problem it solves when that helps position it. If you include a measured result, name the workload and link to the evidence.
 - Put the most useful link near the top when readers need it, such as the docs, a playground, or a release page.
-- Show a screenshot for a visual project or a small working example for a library when it helps readers understand what they get.
+- Use the project's logo if it is intended for the README. Place screenshots next to what they illustrate. Include an AI or development disclosure when the maintainer has documented one.
 
 ## Get the reader to a first result
 
-- Give the shortest supported path to install, run, or use the project. State prerequisites before the steps that need them and show what success looks like.
-- Give readers a separate path when the setup differs by platform, editor, or other choice they need to make.
+- Give the shortest supported path to install, run, or use the project. Put prerequisites before the commands and show what success looks like afterward.
+- Keep sequential commands in one copyable block when readers can run them together. Split the block when readers need to make a choice, check a result, or act on a warning.
+- Cover alternate setup paths when readers need them. Link to existing guides for platform-specific steps.
 - For a repository readers browse, point them to the file, example, or guide they should open first.
 
 ## Organize the rest around reader tasks
 
+- Pick an example, template, or demo that shows what the project does well. Give readers a short way to try it or link to the full example.
 - Add sections for what readers need next, such as configuration, usage examples, or troubleshooting.
-- Link to longer guides or reference docs. Keep the README focused on what readers need to evaluate or start using the project.
+- Apply the shared [callout and link rules](../writing-docs/SKILL.md#callouts-and-links). Use a callout for important warnings, such as an upgrade that needs manual steps. Link to existing instructions and collect useful follow-up links, such as migration, known limits, or the changelog, under a short section near the end.
 
 ## Close with project details
 
