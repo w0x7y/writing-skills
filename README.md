@@ -10,6 +10,17 @@ Three skills that help coding agents write clear prose, documentation, and proje
 
 ## Install
 
+With Node.js 22.20 or later, run this from your project directory.
+
+```sh
+npx skills add w0x7y/writing-skills --skill '*' \
+  -a codex -a claude-code -a antigravity-cli
+```
+
+Keep the `-a` flags for the agents you use. Add `-g` to install for all projects. Start a new agent session to pick up the skills.
+
+### Manual setup
+
 Clone the repository and link the three skill folders into your agent's personal skills directory.
 
 - Codex uses `~/.agents/skills`.
